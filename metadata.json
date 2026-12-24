@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Voice",
+  "description": "Futuristic seven-character Punjabi voice assistant powered by Gemini with glowing RGB edge HUD, wake-word listening, and mobile actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
